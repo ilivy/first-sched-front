@@ -1,0 +1,25 @@
+{
+  "files": {
+    "main.css": "./static/css/main.22a8ad19.css",
+    "main.js": "./static/js/main.46e9b6aa.js",
+    "static/js/900.2b1c3c0c.chunk.js": "./static/js/900.2b1c3c0c.chunk.js",
+    "static/js/866.d6faf6ea.chunk.js": "./static/js/866.d6faf6ea.chunk.js",
+    "static/js/507.08da9d3c.chunk.js": "./static/js/507.08da9d3c.chunk.js",
+    "static/js/980.4f6c5e4a.chunk.js": "./static/js/980.4f6c5e4a.chunk.js",
+    "static/js/845.4d65c2f3.chunk.js": "./static/js/845.4d65c2f3.chunk.js",
+    "static/css/369.3d8f125b.chunk.css": "./static/css/369.3d8f125b.chunk.css",
+    "static/js/369.4790f4d0.chunk.js": "./static/js/369.4790f4d0.chunk.js",
+    "static/js/852.b1810bd8.chunk.js": "./static/js/852.b1810bd8.chunk.js",
+    "static/js/539.5387af99.chunk.js": "./static/js/539.5387af99.chunk.js",
+    "static/media/bkg_private_chat.png": "./static/media/bkg_private_chat.a20b40fe2ef84aa08545.png",
+    "static/media/bkg_private_chat_sm.png": "./static/media/bkg_private_chat_sm.21f7c17aa562a6d6e58f.png",
+    "static/media/woff": "./static/media/5c1a8c271e68390145da.5c1a8c271e68390145da.woff",
+    "static/media/bkg_chat_banner.png": "./static/media/bkg_chat_banner.f26f540fa8f857770793.png",
+    "static/media/woff2": "./static/media/7082adfe0b49e2f8da5b.7082adfe0b49e2f8da5b.woff2",
+    "index.html": "./index.html"
+  },
+  "entrypoints": [
+    "static/css/main.22a8ad19.css",
+    "static/js/main.46e9b6aa.js"
+  ]
+}
